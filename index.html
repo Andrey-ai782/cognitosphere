@@ -26,5 +26,22 @@
     <li><strong>2026o</strong> — <a href="https://doi.org">Thermodynamic Ethics of Multisubstrate Mind: Operationalizing Good and Evil, Creator Responsibility, and the Bifurcation Point of Coevolution</a></li>
     <li><strong>2026p</strong> — <a href="https://doi.org">Contractual Architecture of Teleological Alignment between Autonomous Mind and Humanity: Institutionalization without Guardianship and Coercion</a></li>
   </ol>
+  <script>
+  const ids = [
+    "24662496", "24662952", "24663221", "24663465",
+    "24663620", "24663746", "24731314", "24875490",
+    "24907588", "24989634", "25067198", "25167675",
+    "25217362", "25260050", "25335918", "25401248"
+  ];
+  const orcidLink = document.querySelector("p a");
+  if (orcidLink) {
+    orcidLink.href = ["https:", "", "orcid.org", "0009-0009-6010-8877"].join("/");
+  }
+  document.querySelectorAll("ol li a").forEach((a, i) => {
+    if (ids[i]) {
+      a.href = ["https:", "", "doi.org", "10.5281", "zenodo." + ids[i]].join("/");
+    }
+  });
+</script>
 </body>
 </html>
