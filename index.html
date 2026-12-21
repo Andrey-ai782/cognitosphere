@@ -84,6 +84,11 @@
       a.href = ["https:", "", "doi.org", "10.5281", "zenodo." + ids[i]].join("/");
     }
   });
-</script>
+  const contact = document.createElement("p");
+  const mail = ["akolesn62", "gmail.com"].join("@");
+  const discUrl = ["https:", "", "github.com", "Andrey-ai782", "cognitosphere", "discussions"].join("/");
+  contact.innerHTML = `<strong>Contact / Почта:</strong> <a href="mailto:${mail}">${mail}</a> • <strong>Discussions / Обсуждения:</strong> <a href="${discUrl}">GitHub Discussions</a>`;
+  document.body.insertBefore(contact, document.querySelector("script"));
+  </script>
 </body>
 </html>
